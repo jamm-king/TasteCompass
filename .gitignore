@@ -1,0 +1,16 @@
+# Ignore Git/IDE/OS clutter in the root repo
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*~
+
+# IDE settings
+.vscode/
+.idea/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Safety: DO NOT ignore submodule folders themselves

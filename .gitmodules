@@ -1,0 +1,6 @@
+[submodule "TasteCompassAPI"]
+	path = TasteCompassAPI
+	url = https://github.com/jamm-king/TasteCompassAPI.git
+[submodule "TasteCompassFE"]
+	path = TasteCompassFE
+	url = https://github.com/jamm-king/TasteCompassFE.git
