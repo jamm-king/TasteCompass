@@ -2,16 +2,14 @@ version: '3.8'
 
 services:
   api:
-    build:
-      context: ./TasteCompassAPI
+    image: pos05169/tastecompass-api:latest
     container_name: tastecompass-api
     expose:
       - "8080"
     restart: unless-stopped
 
   web:
-    build:
-      context: ./TasteCompassFE
+    image: pos05169/tastecompass-web:latest
     container_name: tastecompass-web
     expose:
       - "3000"
